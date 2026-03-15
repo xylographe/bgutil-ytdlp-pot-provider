@@ -26,7 +26,7 @@ httpServer
                 );
             } else {
                 console.log(
-                    `Started POT server (v${VERSION}) on on address [::]:${PORT_NUMBER}`,
+                    `Started POT server (v${VERSION}) on address [::]:${PORT_NUMBER}`,
                 );
             }
         },
